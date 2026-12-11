@@ -19,7 +19,7 @@ Difficultés : Facile (100 pts), Moyen (200 pts), Difficile (300 pts), Final (50
 
 ## Jouer
 
-- En ligne : activez GitHub Pages sur la branche `main` (Settings → Pages), puis ouvrez l'URL du dépôt.
+- En ligne : activez GitHub Pages sur la branche `main` (Settings → Pages), puis ouvrez l'URL du dépôt.   https://vbenji23.github.io/palace-ctf/
 - En local : ouvrez `index.html` dans un navigateur.
 
 La progression est gardée dans le navigateur (localStorage). Le bouton « Réinitialiser » repart de zéro.
