@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le Céleste · Carte des cocktails</title>
+<style>
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0f1420;color:#e8dcc0;font-family:Georgia,serif}
+.carte{max-width:420px;width:90%;border:1px solid #b8955a;padding:28px 24px;text-align:center;background:#151b2a}
+h1{font-weight:normal;letter-spacing:.15em;font-size:1.3rem;color:#d4b072;margin:0 0 4px}
+small{color:#8a8f9c}
+ul{list-style:none;padding:0;margin:22px 0;text-align:left}
+li{display:flex;justify-content:space-between;border-bottom:1px dotted #3a4256;padding:7px 0}
+.err{margin-top:18px;font-family:monospace;font-size:.8rem;color:#c96a5a}
+a{color:#d4b072}
+</style>
+</head>
+<body>
+<div class="carte">
+  <h1>LE CÉLESTE</h1>
+  <small>Rooftop · Carte des cocktails</small>
+  <ul>
+    <li><span>Coupe Impériale</span><span>32 €</span></li>
+    <li><span>Negroni du Palace</span><span>24 €</span></li>
+    <li><span>Spritz Céleste</span><span>21 €</span></li>
+    <li><span>Orangeade maison</span><span>12 €</span></li>
+  </ul>
+  <div class="err" id="err"></div>
+  <p><a href="index.html">← Retour à l'audit</a></p>
+</div>
+<script>
+// Le minibar refuse la session : seul le paramètre de l'adresse compte.
+if(new URLSearchParams(location.search).get("code")){
+  document.getElementById("err").textContent="Session minibar expirée — paramètre de déverrouillage non reconnu.";
+}
+</script>
+</body>
+</html>

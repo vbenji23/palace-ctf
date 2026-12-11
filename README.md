@@ -13,7 +13,7 @@ CTF jouable dans le navigateur. Vous êtes auditeur, mandaté par la directrice 
 | 3 | Couloirs | Cartes-clés : format binaire, somme de contrôle, journaux, JWT |
 | 4 | Conciergerie | Injection de prompt, en-têtes de mail, script obfusqué, OSINT interne |
 | 5 | Suite Impériale | Crypto et reverse : Vigenère, RSA, MD5, firmware |
-| T | Rooftop | Stéganographie, Morse, QR code, enquête finale |
+| T | Rooftop | Stéganographie, Morse, analyse d'URL, enquête finale |
 
 Difficultés : Facile (100 pts), Moyen (200 pts), Difficile (300 pts), Final (500 pts). Chaque défi a un indice.
 
@@ -24,7 +24,7 @@ Difficultés : Facile (100 pts), Moyen (200 pts), Difficile (300 pts), Final (50
 
 La progression est gardée dans le navigateur (localStorage). Le bouton « Réinitialiser » repart de zéro.
 
-Outils utiles : un décodeur base64/hex (CyberChef), exiftool, zsteg ou Aperi'Solve, un lecteur de QR code, un peu de Python.
+Outils utiles : un décodeur base64/hex (CyberChef), exiftool, zsteg ou Aperi'Solve, un peu de Python.
 
 ## Règles
 
